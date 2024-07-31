@@ -49,7 +49,7 @@ To make the porting easier we made a folder that consists of all the mod config 
 _Some mods have there config files in the steam app data and to replace these we have to navigate as such;_
 
 Go to steam and go to the city skylines launch page. From there go to;\
-** ⚙️ > Manage > Browse Local Files
+_**⚙️ > Manage > Browse Local Files**_
 ![image](https://github.com/user-attachments/assets/35a1a820-9c63-47ad-8354-49c2c1eace43)
 
 After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
@@ -70,7 +70,8 @@ From the Game Menu go to;\
 _**Options > Loading Screen Revisited**_
 Here change the settings according to the screenshot provided below.
 ![image](https://github.com/user-attachments/assets/446ad6aa-32d5-46b5-aeae-cbdfe9c59d50)
-\_**Don't Change the prefab skip file location**_
+
+_**Don't Change the prefab skip file location**_
 
 ### 3.2.4 Loading the Game 
 Finally after all the configurations you can load the game. Navigate to the game menu;\
