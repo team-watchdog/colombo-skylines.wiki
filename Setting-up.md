@@ -19,6 +19,7 @@ We recommend using a high powered windows PC to run the Colombo Skylines save fi
 After the installation is complete, you have to download certain Mods that made the simulation of Colombo possible and some assets that gave the look and feel of Colombo city to the game. To make the process easier we have made workshop collections to easily add the relevant mods and assets. They are categorized according to the type of Assets or Mods that are inside each collection and by subscribing to them you can get the you can get the intended mods & assets (_Make sure you add only, don't override existing assets and mods_).
 
 ## 2.1 Functionality Mods (_Required_)
+[Colombo Skylines: Functionality Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3300239313)\
 This collection of mods help change the functionality of the vanilla game and allow more control over certain functionalities of cities skylines and also allow overriding cities limits. Adding this collection is very much necessary to run the save file without crashing.
 
 ## 2.2 Visual Mods (_Optional_)
