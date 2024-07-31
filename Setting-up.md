@@ -34,8 +34,9 @@ To have the same functionality we intended when designing the city you need to c
 
 ## 3.1 Save Files and Config Files
 ### 3.1.1 Save File Location
-To find the save file Location in your PC, first run the command **_windows + R_**. This will prompt you a window that looks like this,
+To find the save file Location in your PC, first run the command **_windows + R_**. This will prompt you a window that looks like this,\
 ![image](https://github.com/user-attachments/assets/fdfea357-7fe2-403d-9665-c2ef1f252485)
+
 In the text field type %localappdata% and enter, this will open up a file directory which shows your local app data. From that folder navigate to;\
 **Colossal Order > Cities_Skylines > Saves**
 
