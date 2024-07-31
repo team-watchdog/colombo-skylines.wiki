@@ -62,6 +62,8 @@ _**You can pick and choose the necessary config files for you but this won’t g
 ### 3.2.1 Activating the Mods
 After all the config files have been copied accordingly you can launch the game from steam. Here you will find there’s a menu item called Content Manager. Go to;\
 _**Content Manager > Mods**_\
+![image](https://github.com/user-attachments/assets/613fac69-df3c-4cc3-9a2c-8bb7ffda6616)
+
 here you will find the mods you have added to the game. Make sure you tick all the mods to activate them in the game. 
 ### 3.2.2 Changing Graphics Settings
 Before running the game we recommend you adjust the graphic settings according to the capabilities of your PC. Even if you have a high-spec gaming PC, it’s recommended that you keep the Shadows Quality, Textures and Level of Details to medium and increase these values if the PC was able to handle the load.
