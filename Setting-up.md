@@ -51,6 +51,7 @@ _Some mods have there config files in the steam app data and to replace these we
 
 Go to steam and go to the city skylines launch page. From there go to;\
 _**⚙️ > Manage > Browse Local Files**_
+
 ![image](https://github.com/user-attachments/assets/35a1a820-9c63-47ad-8354-49c2c1eace43)
 
 After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
