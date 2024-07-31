@@ -3,7 +3,7 @@ Welcome to the wiki of Colombo Skylines; a simulation of the Colombo Municipal C
 
 ## Table of Contents
 1. Methodology
-2. Setting up
+2. [Setting up](https://github.com/team-watchdog/colomboskylines/wiki/Setting-up)
 3. Data Sources
 4. Challenges and Limitations
 5. Future Improvements
