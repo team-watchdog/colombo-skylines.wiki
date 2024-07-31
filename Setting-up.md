@@ -48,29 +48,33 @@ To make the porting easier we made a folder that consists of all the mod config 
 
 _Some mods have there config files in the steam app data and to replace these we have to navigate as such;_
 
-Go to steam and go to the city skylines launch page. There press on the three dotted option menu and click on browse local files. Here after you’ve located cities skylines file drag or paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
+Go to steam and go to the city skylines launch page. From there go to;\
+** ⚙️ > Manage > Browse Local Files
+![image](https://github.com/user-attachments/assets/35a1a820-9c63-47ad-8354-49c2c1eace43)
 
+After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
 
-You can pick and choose the necessary config files for you but this won’t guarantee you having the same functionality as we intended.
+_**You can pick and choose the necessary config files for you but this won’t guarantee you having the same functionality as we intended.**_
 
 ## 3.2 Launching the Game
 ### 3.2.1 Activating the Mods
-After all the config files have been copied accordingly you can launch the game from steam and get to the game menu. Here you will find there’s a menu item called Content Manager. Go to;
-Content Manager > Mods
+After all the config files have been copied accordingly you can launch the game from steam. Here you will find there’s a menu item called Content Manager. Go to;\
+_**Content Manager > Mods**_\
 here you will find the mods you have added to the game. Make sure you tick all the mods to activate them in the game. 
 ### 3.2.2 Changing Graphics Settings
-Before running the game we recommend you adjust the graphic settings according to the capabilities of your PC. Even if you have a high-spec gaming PC, it’s recommended that you keep the Textures, Level of Details to normal and increase these values after you have launched and run the game without any hassle.
+Before running the game we recommend you adjust the graphic settings according to the capabilities of your PC. Even if you have a high-spec gaming PC, it’s recommended that you keep the Shadows Quality, Textures and Level of Details to medium and increase these values if the PC was able to handle the load.
 ### 3.2.3 Loading Screen Mod
-The Loading Screen mod is very helpful to negate any errors while loading and also increasing the loading speed. It’s good to change some settings in the Loading Screen mod to stop the game from having crashes on the first load.
+The Loading Screen mod is very helpful to increase loading speed and negate any errors while loading. It’s good to change some settings in the Loading Screen mod to stop the game from having crashes on the first load.
 
-From the Game Menu go to;
-Options > Loading Screen Revisited
-Here change the settings according to the screenshot provided below. 
+From the Game Menu go to;\
+_**Options > Loading Screen Revisited**_
+Here change the settings according to the screenshot provided below.
+![image](https://github.com/user-attachments/assets/446ad6aa-32d5-46b5-aeae-cbdfe9c59d50)
+_Don't Change the prefab skip file location_
+
 ### 3.2.4 Loading the Game 
-Finally after all the configurations you can load the game. Navigate to the game menu and 
-Load Game > Colombo.crp 
-This will take some time to load and you can see the assets loading. Don't worry about the missing assets that are marked in orange; they are small assets that don't change the behavior of the game that much.
+Finally after all the configurations you can load the game. Navigate to the game menu;\
+_**Load Game > Colombo - WIP.crp**_\
+This will take some time to load and you can see the assets loading. Don't worry about the missing assets that are marked in orange; they are small assets that doesn't change the behavior of the game that much.
 ## 3.3 After Launch
 After launching the game to double check if the configurations are in place you can manually go to each game mod and check if they are set to the intended ways.
-
-
