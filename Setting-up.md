@@ -6,14 +6,14 @@ First you have to install city skylines using [Steam: Cities Skylines](https://s
 ## 1.1 System Requirements
 We recommend using a high powered windows PC to run the Colombo Skylines save file as it is quite heavy on the computer, with a lot of details that are pushing the game engine to its limit. The underlying limits are mentioned below.
 
-**_Requires a 64-bit processor and operating system_**\
-**OS**: Windows® 10 Home 64 bit\
-**Memory**: 32 GB RAM\
-**Processor**: Intel® Core™ I7 2700K | AMD® Ryzen 7 2700X\
-**Graphics**: Nvidia® GeForce™ GTX 580 (1.5 GB) | AMD® Radeon™ RX 560 (4 GB)\
-**DirectX**: Version 11\
-**Network**: Broadband Internet connection\
-**Storage**: 8 GB available space
+- **_Requires a 64-bit processor and operating system_**
+- **OS**: Windows® 10 Home 64 bit
+- **Memory**: 32 GB RAM
+- **Processor**: Intel® Core™ I7 2700K | AMD® Ryzen 7 2700X
+- **Graphics**: Nvidia® GeForce™ GTX 580 (1.5 GB) | AMD® Radeon™ RX 560 (4 GB)
+- **DirectX**: Version 11
+- **Network**: Broadband Internet connection
+- **Storage**: 8 GB available space
 
 # 2. Mods & Assets
 After the installation is complete, you have to download certain Mods that made the simulation of Colombo possible and some assets that gave the look and feel of Colombo city to the game. To make the process easier we have made workshop collections to easily add the relevant mods and assets. They are categorized according to the type of Assets or Mods that are inside each collection and by subscribing to them you can get the you can get the intended mods & assets (_Make sure you add only, don't override existing assets and mods_).
@@ -26,5 +26,51 @@ This collection consists of all the mods that make cities' skylines more realist
 
 ## 2.3 Assets (_Required_)
 This collection contains all the assets that were used in this save file and the game will crash if these assets are not loaded when the save file is launched.
+
+# 3. Mod & Game Configuration
+To have the same functionality we intended when designing the city you need to configure your mods accordingly. 
+
+**IMPORTANT: Make sure you have backups of the save files of cities you have currently active on cities skylines and also the mod configurations for each of the mods you have used.**
+
+## 3.1 Save Files and Config Files
+### 3.1.1 Save File Location
+To find the save file Location in your PC, first run the command **_windows + R_**. This will prompt you a window that looks like this,
+![image](https://github.com/user-attachments/assets/fdfea357-7fe2-403d-9665-c2ef1f252485)
+In the text field type %localappdata% and enter, this will open up a file directory which shows your local app data. From that folder navigate to;\
+**Colossal Order > Cities_Skylines > Saves**
+
+Here the files with extension .crp are your game save files.
+### 3.1.2 Mod Config Files
+Mod config files are a bit of a different story as they are not as straightforward as the save file to locate. Some mod files are located in;\
+**%localappdata > Colossal Order > Cities_Skylines**
+
+To make the porting easier we made a folder that consists of all the mod config files, save files and all you have to do is navigate to **Colossal Order** File and paste the Cities_Skylines File into that. This will replace the mod config files and change it to the targeted configurations.
+
+_Some mods have there config files in the steam app data and to replace these we have to navigate as such;_
+
+Go to steam and go to the city skylines launch page. There press on the three dotted option menu and click on browse local files. Here after you’ve located cities skylines file drag or paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
+
+
+You can pick and choose the necessary config files for you but this won’t guarantee you having the same functionality as we intended.
+
+## 3.2 Launching the Game
+### 3.2.1 Activating the Mods
+After all the config files have been copied accordingly you can launch the game from steam and get to the game menu. Here you will find there’s a menu item called Content Manager. Go to;
+Content Manager > Mods
+here you will find the mods you have added to the game. Make sure you tick all the mods to activate them in the game. 
+### 3.2.2 Changing Graphics Settings
+Before running the game we recommend you adjust the graphic settings according to the capabilities of your PC. Even if you have a high-spec gaming PC, it’s recommended that you keep the Textures, Level of Details to normal and increase these values after you have launched and run the game without any hassle.
+### 3.2.3 Loading Screen Mod
+The Loading Screen mod is very helpful to negate any errors while loading and also increasing the loading speed. It’s good to change some settings in the Loading Screen mod to stop the game from having crashes on the first load.
+
+From the Game Menu go to;
+Options > Loading Screen Revisited
+Here change the settings according to the screenshot provided below. 
+### 3.2.4 Loading the Game 
+Finally after all the configurations you can load the game. Navigate to the game menu and 
+Load Game > Colombo.crp 
+This will take some time to load and you can see the assets loading. Don't worry about the missing assets that are marked in orange; they are small assets that don't change the behavior of the game that much.
+## 3.3 After Launch
+After launching the game to double check if the configurations are in place you can manually go to each game mod and check if they are set to the intended ways.
 
 
