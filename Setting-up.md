@@ -70,7 +70,7 @@ From the Game Menu go to;\
 _**Options > Loading Screen Revisited**_
 Here change the settings according to the screenshot provided below.
 ![image](https://github.com/user-attachments/assets/446ad6aa-32d5-46b5-aeae-cbdfe9c59d50)
-_Don't Change the prefab skip file location_
+\_**Don't Change the prefab skip file location**_
 
 ### 3.2.4 Loading the Game 
 Finally after all the configurations you can load the game. Navigate to the game menu;\
