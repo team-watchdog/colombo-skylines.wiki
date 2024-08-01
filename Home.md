@@ -6,7 +6,7 @@ If you're trying to understand how this works, we recommend reading through thes
 Please note that you will need two things:
 
 * Steam
-* A copy of Cities Skylines bought via steam. 
+* [A copy of Cities Skylines bought via steam](https://store.steampowered.com/app/255710/Cities_Skylines/). 
 
 If you're new to what these two are, Steam is the game distribution service that allows you to not only acquire city skylines but also to install the various modifications and assets that we have made use of for this project. Cities Skylines is a 2015 city-building game developed by Colossal Order and published by Paradox Interactive. The game is a single-player open-ended city-building simulation. Players engage in urban planning by controlling zoning, road placement, taxation, public services, and public transportation of an area.
 
