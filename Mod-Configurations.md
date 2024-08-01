@@ -16,6 +16,11 @@
 ### Loading Screen Mod Revisited
 ![image](https://github.com/user-attachments/assets/379203bf-f039-44d1-962d-208f5d1852b8)
 
+### Realistic Population 2
+![image](https://github.com/user-attachments/assets/d51c6d75-bbe2-4e8f-aa74-18da27349e64)
+![image](https://github.com/user-attachments/assets/1d835bd2-4eaf-407a-a1e5-9b6306c6cba9)
+![image](https://github.com/user-attachments/assets/926b0ec4-3964-496f-826b-2dc6bbe3b2e4)
+
 ### TM:PE
 #### General
 ![image](https://github.com/user-attachments/assets/1ca0f534-e363-40e9-8c9a-18fcce69dc3e)
