@@ -61,7 +61,7 @@ _Some mods have there config files in the steam app data and to replace these we
 Go to steam and go to the city skylines launch page. From there go to;\
 _**⚙️ > Manage > Browse Local Files**_
 
-![image](https://github.com/user-attachments/assets/35a1a820-9c63-47ad-8354-49c2c1eace43)
+![image](https://github.com/user-attachments/assets/b846d917-5d28-43af-95c5-a316bb7079be)
 
 After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).\
 [Steam App Data](https://github.com/team-watchdog/colombo-skylines/tree/4961fb466910de8b1e3ea4407b3601238bdbc35a/steamappdata)
@@ -84,7 +84,7 @@ The Loading Screen mod is very helpful to increase loading speed and negate any 
 From the Game Menu go to;\
 _**Options > Loading Screen Revisited**_
 Here change the settings according to the screenshot provided below.
-![image](https://github.com/user-attachments/assets/446ad6aa-32d5-46b5-aeae-cbdfe9c59d50)
+![image](https://github.com/user-attachments/assets/4a97b5c3-df61-4961-8745-2812e0faed12)
 
 _**Don't Change the prefab skip file location**_
 
