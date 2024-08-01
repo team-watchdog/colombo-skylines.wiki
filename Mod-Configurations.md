@@ -1,27 +1,38 @@
 ### 81 Tiles 2
+The "81 Tiles 2" mod in Cities: Skylines allows players to unlock and build on all 81 tiles of the game's map, rather than being limited to the default 9 tiles. This enables larger city expansions and more creative freedom in city planning.
 ![image](https://github.com/user-attachments/assets/457eda9c-46c3-46f1-860c-b63900f9009f)
 
 ### Bulldoze it!
+The "Bulldoze It!" mod in Cities: Skylines automatically removes abandoned buildings, preventing a drop in land value and keeping the city landscape clean and functional.\
 ![image](https://github.com/user-attachments/assets/a7d7d6ca-558e-4ddf-b7ee-80edf44a3e98)
 
 ### Game Anarchy
+This mod allows bypassing certain game limitations that are inflicted upon achievements. This will also remove the concept of money to make it easier to build complex systems.\
 ![image](https://github.com/user-attachments/assets/fed80b0d-6b1e-416c-a6c6-5492ca88ee4b)
 
 ### Improved Public Transport
+This mod enhances the public transport in the game, allowing budgets and vehicle unbunching to reduce unnecessary traffic.
 ![image](https://github.com/user-attachments/assets/3d6889b6-d405-4a88-ad8e-ec34f086ce37)
 
 ### Lifecycle Rebalance Revisited
+
 ![image](https://github.com/user-attachments/assets/fc73f500-9630-426d-87b3-83477cf8362b)
 
 ### Loading Screen Mod Revisited
+Loading screen mod makes the game loading process faster and also try to recover from errors in the process. It also allows logs asset errors so you can resolve by going to the report folder of the local app data file.
+
 ![image](https://github.com/user-attachments/assets/379203bf-f039-44d1-962d-208f5d1852b8)
 
 ### Realistic Population 2
+Realistic population allows setting population for each building that makes the city more realistic and allows us to get the high population levels we've achieved.
+
 ![image](https://github.com/user-attachments/assets/d51c6d75-bbe2-4e8f-aa74-18da27349e64)
 ![image](https://github.com/user-attachments/assets/1d835bd2-4eaf-407a-a1e5-9b6306c6cba9)
 ![image](https://github.com/user-attachments/assets/926b0ec4-3964-496f-826b-2dc6bbe3b2e4)
 
 ### TM:PE
+TM:PE offers advanced traffic management tools. It allows players to control traffic flow through features like lane restrictions, speed limits, traffic light customization, and priority rules. The mod also includes options for vehicle restrictions, roundabout settings, and junction management, helping players optimize traffic efficiency and reduce congestion in their cities.
+
 #### General
 ![image](https://github.com/user-attachments/assets/1ca0f534-e363-40e9-8c9a-18fcce69dc3e)
 ![image](https://github.com/user-attachments/assets/6caee85c-39fc-4b61-8086-3313c1ee6f52)
