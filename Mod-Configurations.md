@@ -1,23 +1,28 @@
 ### 81 Tiles 2
 The "81 Tiles 2" mod in Cities: Skylines allows players to unlock and build on all 81 tiles of the game's map, rather than being limited to the default 9 tiles. This enables larger city expansions and more creative freedom in city planning.
+
 ![image](https://github.com/user-attachments/assets/1b101a23-2b93-49cf-b8d1-423d1db7091f)
 
 ### Bulldoze it!
-The "Bulldoze It!" mod in Cities: Skylines automatically removes abandoned buildings, preventing a drop in land value and keeping the city landscape clean and functional.\
+The "Bulldoze It!" mod in Cities: Skylines automatically removes abandoned buildings, preventing a drop in land value and keeping the city landscape clean and functional.
+
 ![image](https://github.com/user-attachments/assets/040c5df5-d2b1-44fc-8b94-a7c595dbeec5)
 
 ### Game Anarchy
-This mod allows bypassing certain game limitations that are inflicted upon achievements. This will also remove the concept of money to make it easier to build complex systems.\
+This mod allows bypassing certain game limitations that are inflicted upon achievements. This will also remove the concept of money to make it easier to build complex systems.
+
 ![image](https://github.com/user-attachments/assets/fed80b0d-6b1e-416c-a6c6-5492ca88ee4b)
 
 ### Improved Public Transport
 This mod enhances the public transport in the game, allowing budgets and vehicle unbunching to reduce unnecessary traffic.
+
 ![image](https://github.com/user-attachments/assets/d2da2856-76d8-4c35-8813-fea69e6a0d76)
 
 ### Lifecycle Rebalance Revisited
 Lifecycle Rebalance mod adjusts the game's demographic and lifecycle dynamics to create more realistic population growth and aging patterns. This mod modifies how citizens age, move in, and out of the city, as well as how they progress through life stages like childhood, adulthood, and old age. It aims to smooth out population waves and provide a more consistent and realistic city growth experience, affecting aspects like education, employment, and housing demand.
 
 As an added bonus it also allows vehicle preferences of each sim which we have utilized to match values in the research.
+
 ![image](https://github.com/user-attachments/assets/171002ed-07e3-4164-a891-06a7e5a7411a)
 
 ### Loading Screen Mod Revisited
