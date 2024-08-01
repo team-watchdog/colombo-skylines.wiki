@@ -36,6 +36,11 @@ To have the same functionality we intended when designing the city you need to c
 **IMPORTANT: Make sure you have backups of the save files of cities you have currently active on cities skylines and also the mod configurations for each of the mods you have used.**
 
 ## 3.1 Save Files and Config Files
+
+First, download the .crp file here: https://github.com/team-watchdog/colombo-skylines/releases/download/v1.0.0/Colombo.crp
+
+This is the save file that contains our city of Colombo. Next, you must place this into the save file location of your copy of Cities Skylines.
+
 ### 3.1.1 Save File Location
 To find the save file Location in your PC, first run the command **_windows + R_**. This will prompt you a window that looks like this,\
 ![image](https://github.com/user-attachments/assets/fdfea357-7fe2-403d-9665-c2ef1f252485)
@@ -43,7 +48,7 @@ To find the save file Location in your PC, first run the command **_windows + R_
 In the text field type %localappdata% and enter, this will open up a file directory which shows your local app data. From that folder navigate to;\
 **Colossal Order > Cities_Skylines > Saves**
 
-Here the files with extension .crp are your game save files.
+
 ### 3.1.2 Mod Config Files
 Mod config files are a bit of a different story as they are not as straightforward as the save file to locate. Some mod files are located in;\
 **%localappdata > Colossal Order > Cities_Skylines**
@@ -70,6 +75,7 @@ _**Content Manager > Mods**_\
 ![image](https://github.com/user-attachments/assets/613fac69-df3c-4cc3-9a2c-8bb7ffda6616)
 
 here you will find the mods you have added to the game. Make sure you tick all the mods to activate them in the game. 
+
 ### 3.2.2 Changing Graphics Settings
 Before running the game we recommend you adjust the graphic settings according to the capabilities of your PC. Even if you have a high-spec gaming PC, it’s recommended that you keep the Shadows Quality, Textures and Level of Details to medium and increase these values if the PC was able to handle the load.
 ### 3.2.3 Loading Screen Mod
@@ -84,8 +90,11 @@ _**Don't Change the prefab skip file location**_
 
 ### 3.2.4 Loading the Game 
 Finally after all the configurations you can load the game. Navigate to the game menu;\
-_**Load Game > Colombo - WIP.crp**_\
+_**Load Game > Colombo.crp**_\
 This will take some time to load and you can see the assets loading. Don't worry about the missing assets that are marked in orange; they are small assets that doesn't change the behavior of the game that much.
+
 ## 3.3 After Launch
 After launching the game to double check if the configurations are in place you can manually go to each game mod and check if they are set to the intended ways.
 [Mod Configurations](https://github.com/team-watchdog/colombo-skylines/wiki/Mod-Configurations)
+
+
