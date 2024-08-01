@@ -57,7 +57,7 @@ _**⚙️ > Manage > Browse Local Files**_
 
 After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
 
-_**You can pick and choose the necessary config files for you but this won’t guarantee you having the same functionality as we intended.**_
+_**You can pick and choose the necessary config files, but this won’t guarantee you having the same functionality as we intended.**_
 
 ## 3.2 Launching the Game
 ### 3.2.1 Activating the Mods
