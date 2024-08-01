@@ -4,8 +4,4 @@ Welcome to the wiki of Colombo Skylines; a simulation of the Colombo Municipal C
 ## Table of Contents
 1. [Introduction & Methodology](https://github.com/team-watchdog/colombo-skylines/wiki/Introduction-and-methodology)
 2. [Setting up](https://github.com/team-watchdog/colomboskylines/wiki/Setting-up)
-3. Data Sources
-4. Challenges and Limitations
-5. Future Improvements
-6. Contributing
-7. License
+3. [Mod Configurations](https://github.com/team-watchdog/colombo-skylines/wiki/mod-configurations)
