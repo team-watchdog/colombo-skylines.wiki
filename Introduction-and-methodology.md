@@ -115,11 +115,17 @@ From the official documentation:
 _Clicking on a citizen as they walk around your city will bring up the citizen information window with some basic information about them:_
 
 _- Name (which you can change)_
+
 _- Level of education_
+
 _- Life stage_
+
 _- Place of residence_
+
 _- Place of employment or education. Citizens not in work or education will be reported as "unemployed"_
+
 _- Current activity. This will report their destination if they're currently traveling._
+
 
 _The game also associates individual citizens with health and wealth values, although these are not viewable without mods. Similarly the game also associates citizens with cohabiting family units, relationships which are very hard to track without dedicated mods._
 
@@ -128,10 +134,15 @@ _Education allows your citizens to work better jobs with higher educational requ
 _With age, citizens in the game progress through five life stages:_
 
 _1. Children - will go to elementary schools if there is capacity for them._
+
 _2. Teens - will go to high schools if there is capacity for them._
+
 _3. Young Adults - will either attend universities or Campus Areas, or join the jobs market like adults. The 'Education Boost' policy will make them more likely to choose education and the 'Schools Out' policy will make them more likely to choose employment._
+
 _4. Adults - On becoming adults, citizens will move out of their parent's homes and find new ones. Adults will partner with other adults and have children. Adults will form the bulk of your city's workforce._
+
 _5. Seniors - On becoming seniors citizens will retire from their jobs. They will continue to shop and use your city's services._
+
 
 So getting us our little toy universe model here working involves getting virtual people to live in our city in a manner that’s broadly consistent with how reality works.
 
