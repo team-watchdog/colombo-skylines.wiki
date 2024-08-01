@@ -3,7 +3,12 @@ In early 2024, we embarked on a project that could potentially help the general 
 The underlying idea was derived from our experiences at Watchdog. While there is professional expertise out there, that expertise tends to be usually in academic papers and reports, and visualizing things is often quite difficult. If we want everyday citizens to understand some of the problems that we face and to be better able to judge the impact of different decisions, then we need to build something that is a little bit friendlier and more visual.
 Usually, the software used for these kinds of analysis are complex heavyweight creations, such as CUBE or OpenPaths. 
 
-Our choice was a 2015 video game called Cities Skylines. It is a piece of software that heavily focuses on agent-based simulation of urban design and of traffic and of city management by individually simulating citizens who go about making decisions in a city.  Almost immediately on release, it developed a reputation for being one of the most complex and flexible simulations available to the public - such that people almost immediately began building real cities, such as Chicago, Hong Kong and Beunos Aires within the game itself. Over the years, a thriving scene of modifications, usually called mods, has developed allowing users to push the abilities of the game and its underlying engine further. Therefore, we decided to use this as a base to help our readers better visualize the existing city, as well as potential social impacts of different infrastructure propositions.
+Hence, Cities Skylines. For those who are new to it: Skylines is a game. It is a piece of software that heavily focuses on agent-based simulation of urban design and of traffic and of city management by individually simulating citizens who go about making decisions in a city.  
+
+Almost immediately on release, it developed a reputation for being one of the most complex and flexible simulations available to the public - such that people almost immediately began building real cities, [such as Chicago, Hong Kong and Beunos Aires](https://www.theguardian.com/cities/gallery/2015/jul/15/bulldoze-white-house-real-cities-cities-skylines-in-pictures) within the game itself. Over the years, a thriving scene of modifications, usually called mods, has developed allowing users to push the abilities of the game and its underlying engine further. 
+
+Therefore, we decided to use this as a base to help our readers better visualize the existing city, as well as potential social impacts of different infrastructure propositions.
+
 Choices were also dictated by cost, ease of use and visual ability. CUBE, the de-facto standard in Sri Lankan academic modeling, costs $6,000 – 8,600 for an annual license, and requires expertise to handle. Skylines costs $19.99 for a perpetual license for something that’s designed for the general public to interact with. In addition, the visualization capability of Cities Skylines far exceeds that of CUBE, allowing us to create cities that actually mimic the visual characteristics of real life. 
 
 Of course, this comes with trade-offs. Skylines comes with a hard limit on the virtual populations that it can support. When modified to the limit, the salient ones, for us, are:
@@ -94,104 +99,84 @@ Having assigned the zones for the less recognisable buildings of the city, we us
 We then allowed the first version of the city to develop while we worked on invisible infrastructure, water, electricity, garbage collection, firefighting and crime. 
 
 
-3. Administrative divisions
+# 3. Administrative divisions
+
 Administrative divisions are not strictly a necessary thing for these types of cities in virtual space. However, to maintain fidelity, we used the maps from the Colombo Municipal Council to partition our city into 15 districts. Doing this also allows us to observe statistics from each individual district so that when we calibrate populations, we can do it at a slightly more granular degree.
+
+![image](https://github.com/user-attachments/assets/a7374765-5445-4bb6-9285-0b6a138fe686)
+
  
- 4. Citizens and populations [X]
+# 4. Citizens and populations
+
 Cities Skylines is an agent-based simulation. That is to say, that while the designer has significant control over the environment, the key interactions come from simulated citizens within the game environment.  Citizens move into cities, they grow up, they go to school, they go to university, they get jobs, they travel back and forth from work and eventually they die and their corpses must be collected. The decisions that they make are based on a complex internal matrix of needs and desires. 
+
 From the official documentation:
-Clicking on a citizen as they walk around your city will bring up the citizen information window with some basic information about them:
-Name (which you can change)
-Level of education
-Life stage
-Place of residence
-Place of employment or education. Citizens not in work or education will be reported as "unemployed"
-Current activity. This will report their destination if they're currently traveling.
-The game also associates individual citizens with health and wealth values, although these are not viewable without mods. Similarly the game also associates citizens with cohabiting family units, relationships which are very hard to track without dedicated mods.
-Education allows your citizens to work better jobs with higher educational requirements. Industry, commerce and office buildings will only be able to level up if they can employ sufficiently educated workers. The level of residential buildings are also partially dependent upon the smarts of their occupants. Education is provided to the city's youth via schools and universities.
-With age, citizens in the game progress through five life stages:
-Children - will go to elementary schools if there is capacity for them.
-Teens - will go to high schools if there is capacity for them.
-Young Adults - will either attend universities or Campus Areas, or join the jobs market like adults. The 'Education Boost' policy will make them more likely to choose education and the 'Schools Out' policy will make them more likely to choose employment.
-Adults - On becoming adults, citizens will move out of their parent's homes and find new ones. Adults will partner with other adults and have children. Adults will form the bulk of your city's workforce.
-Seniors - On becoming seniors citizens will retire from their jobs. They will continue to shop and use your city's services.
+
+`Clicking on a citizen as they walk around your city will bring up the citizen information window with some basic information about them:`
+`Name (which you can change)`
+`Level of education`
+`Life stage`
+`Place of residence`
+`Place of employment or education. Citizens not in work or education will be reported as "unemployed"`
+`Current activity. This will report their destination if they're currently traveling.`
+`The game also associates individual citizens with health and wealth values, although these are not viewable without mods. Similarly the game also associates citizens with cohabiting family units, relationships which are very hard to track without dedicated mods.`
+`Education allows your citizens to work better jobs with higher educational requirements. Industry, commerce and office buildings will only be able to level up if they can employ sufficiently educated workers. The level of residential buildings are also partially dependent upon the smarts of their occupants. Education is provided to the city's youth via schools and universities.`
+`With age, citizens in the game progress through five life stages:`
+`Children - will go to elementary schools if there is capacity for them.`
+`Teens - will go to high schools if there is capacity for them.`
+`Young Adults - will either attend universities or Campus Areas, or join the jobs market like adults. The 'Education Boost' policy will make them more likely to choose education and the 'Schools Out' policy will make them more likely to choose employment.`
+`Adults - On becoming adults, citizens will move out of their parent's homes and find new ones. Adults will partner with other adults and have children. Adults will form the bulk of your city's workforce.`
+`Seniors - On becoming seniors citizens will retire from their jobs. They will continue to shop and use your city's services.`
 
 So getting us our little toy universe model here working involves getting virtual people to live in our city in a manner that’s broadly consistent with how reality works.
+
 The UN state of Sri Lankan cities 2018 report estimates a little over 561,314 people as a population of the Colombo Metropolitan Area. Comtrans report puts the population at 318,397 for 2012. This means the population increases by 40486 per year. We checked this against the 2021 Household Income and Expenditure Survey (HIES) which records 41k births in 2021, so this is broadly accurate. For 2020, using linear regression, this gives us 642,286 people in the city of Colombo, with about 742,916 people coming in to work in the city from the outskirts.
+
 To obtain the more granular information we needed for the CMC, we consulted Professor Amal S. Kumarage, Senior Professor at the Department of Transport and Logistics Management at the University of Moratuwa. 
+
 The Colombo Municipal area, which is what we are building, spans the Colombo DSD and Thimbirigasyaya DSD. We were given statistics for 2014 and 2035 projects; deriving from that, we arrive at the following statistics for 2020: 
+
 1,048,000 total people - coincidentally near the exact upper bound of what Skylines can handle
 555,300  of these are night time population (which is our best assumption for people who actually live here).
 492,700 people commuting in during the day 
 These figures match the statistics provided by the Colombo Municipal Council: 555,031 residents and a floating population of “nearly 500,000”. 
+
 Key to making this distribution better mirror reality is in understanding where that commuting population arrives from.  The CoMTrans plan (Analysis of Transport Corridors) and the work of the University of Moratuwa show seven major entry points into the city. 
+
 From this we were able to extract the following percentages of traffic flow:
 
 
-Corridor Name
-2013 commuter
-2035 commuter population projection
-2020 derived
-Percentage (2020)
-Negombo road
-245,880
-761,493
-409,939
-16.73%
-Kandy road
-437,120
-966,101
-605,432
-24.71%
-Low level Rd
-150,000
-201,779
-166,475
-6.80%
-Malabe Rd
-348,000
-656,040
-446,013
-18.21%
-High level Rd
-174,000
-397,561
-245,133
-10.01%
-Horana Rd
-130,000
-448,505
-231,343
-9.44%
-Galle Rd
-298,000
-447,518
-345,574
-14.11%
-Total
-1,783,000
-3,878,997
-2,449,909
-100.00%
+| Corridor Name | 2013 commuter | 2035 commuter population projection | 2020 derived | Percentage (2020) |
+|---------------|---------------|-------------------------------------|--------------|-------------------|
+| Negombo road  | 245,880       | 761,493                             | 409,939      | 16.73%            |
+| Kandy road    | 437,120       | 966,101                             | 605,432      | 24.71%            |
+| Low level Rd  | 150,000       | 201,779                             | 166,475      | 6.80%             |
+| Malabe Rd     | 348,000       | 656,040                             | 446,013      | 18.21%            |
+| High level Rd | 174,000       | 397,561                             | 245,133      | 10.01%            |
+| Horana Rd     | 130,000       | 448,505                             | 231,343      | 9.44%             |
+| Galle Rd      | 298,000       | 447,518                             | 345,574      | 14.11%            |
+| Total         | 1,783,000     | 3,878,997                           | 2,449,909    | 100.00%           |
+
 
 Using traffic flow ratios as a base, we distributed the citizens coming in from outside the city by adding population centers along the extended edge of these corridors according to this ratio. These population centers are high-rise apartments from where virtual citizens need to commute into the city to work, to learn, and then return home. 
-Cities Skylines make certain assumptions about the nature of populations.
-We use two specific mods here to allow us to customize the nature of our population:
-Realistic Population 2 2.2.2.4
-Lifecycle Rebalance Revisited 1.6.8
+
+Next, we had to dial in behaviour. Cities Skylines makes certain assumptions about the nature of populations. We use two specific mods here to allow us to customize the nature of our population Realistic Population 2 2.2.2.4 and Lifecycle Rebalance Revisited 1.6.8
+
 The first mod allows us to change the numbers of households and jobs in buildings to more accurately reflect real-world values. It lets us calculate building floorspace and use that as the basis of assigning a population (households, workplaces, or students).
+
 The second allows us to adjust school eligibility ages, lifespans and ageing milestones, ageing speed (compared to game time), transport preferences, and the education levels of people migrating into the city. 
+
 This allows us to mimic the transient nature of a floating population. Virtual citizens now commute into the city and commute out after work. 
+
 From our data gathering, we also estimated the population spread at 14742 people per square kilometer, or 0.0147 per square meter.
 
-Note that the actual population estimate varies widely. 
-The density of the city of Colombo is estimated at 13364 persons per square kilometer by FAO. 
+_Note that the actual population estimate varies widely._ The density of the city of Colombo is estimated at 13364 persons per square kilometer by FAO. 
 Using data from Meta, we were able to examine multiple custom patches ranging from 50 sq.km to 88 sq.km and derive a median of 9582 persons per square kilometer. 
 
-Colombo Municipal Council gives us a figure of 14,742 people per square kilometer - a resting population of 550,030 divided by 37.31 square km. 
-Using these figures and others from our data gathering, we use the following settings:
+![image](https://github.com/user-attachments/assets/0698454f-4788-4619-9d86-5e0706e0fe46)
 
-We verified these changes against the population maps that we had built with data from Mera. This allowed us to verify that areas of high population density did in fact have larger numbers of citizens in them and areas of low population density followed likewise. 
+Colombo Municipal Council gives us a figure of 14,742 people per square kilometer - a resting population of 550,030 divided by 37.31 square km. 
+Using these figures and others from our data gathering, we use the settings we've described in the Population section of this wiki. We verified these changes against the population maps that we had built with data from Mera. This allowed us to verify that areas of high population density did in fact have larger numbers of citizens in them and areas of low population density followed likewise. 
 
 
 
