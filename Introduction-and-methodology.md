@@ -4,7 +4,12 @@ _"All models are wrong, but some are useful." - George E.P. Box_
 
 In early 2024, we embarked on a project that could potentially help the general public better understand the city of Colombo and impacts of various urban design interventions. 
 
-The underlying idea was derived from our experiences at Watchdog. While there is professional expertise out there, that expertise tends to be usually in academic papers and reports, and visualizing things is often quite difficult. If we want everyday citizens to understand some of the problems that we face and to be better able to judge the impact of different decisions, then we need to build something that is a little bit friendlier and more visual.
+The underlying idea was derived from our experiences at Watchdog. [We wrote a massive chonker of a piece a while back, spanning 13,000 words, about how transport works in Sri Lanka](https://watchdog.team/article/too-slow-too-furious).
+
+![image](https://github.com/user-attachments/assets/8e241c88-446b-4f39-a446-80f08a6ec618)
+
+While there is professional expertise out there, that expertise tends to be usually in academic papers and reports, and visualizing things is often quite difficult. If we want everyday citizens to understand some of the problems that we face and to be better able to judge the impact of different decisions, then we need to build something that is a little bit friendlier and more visual.
+
 Usually, the software used for these kinds of analysis are complex heavyweight creations, such as CUBE or OpenPaths. 
 
 Hence, Cities Skylines. For those who are new to it: Skylines is a game. It is a piece of software that heavily focuses on agent-based simulation of urban design and of traffic and of city management by individually simulating citizens who go about making decisions in a city.  
