@@ -112,21 +112,26 @@ Cities Skylines is an agent-based simulation. That is to say, that while the des
 
 From the official documentation:
 
-`Clicking on a citizen as they walk around your city will bring up the citizen information window with some basic information about them:`
-`Name (which you can change)`
-`Level of education`
-`Life stage`
-`Place of residence`
-`Place of employment or education. Citizens not in work or education will be reported as "unemployed"`
-`Current activity. This will report their destination if they're currently traveling.`
-`The game also associates individual citizens with health and wealth values, although these are not viewable without mods. Similarly the game also associates citizens with cohabiting family units, relationships which are very hard to track without dedicated mods.`
-`Education allows your citizens to work better jobs with higher educational requirements. Industry, commerce and office buildings will only be able to level up if they can employ sufficiently educated workers. The level of residential buildings are also partially dependent upon the smarts of their occupants. Education is provided to the city's youth via schools and universities.`
-`With age, citizens in the game progress through five life stages:`
-`Children - will go to elementary schools if there is capacity for them.`
-`Teens - will go to high schools if there is capacity for them.`
-`Young Adults - will either attend universities or Campus Areas, or join the jobs market like adults. The 'Education Boost' policy will make them more likely to choose education and the 'Schools Out' policy will make them more likely to choose employment.`
-`Adults - On becoming adults, citizens will move out of their parent's homes and find new ones. Adults will partner with other adults and have children. Adults will form the bulk of your city's workforce.`
-`Seniors - On becoming seniors citizens will retire from their jobs. They will continue to shop and use your city's services.`
+_Clicking on a citizen as they walk around your city will bring up the citizen information window with some basic information about them:_
+
+_- Name (which you can change)_
+_- Level of education_
+_- Life stage_
+_- Place of residence_
+_- Place of employment or education. Citizens not in work or education will be reported as "unemployed"_
+_- Current activity. This will report their destination if they're currently traveling._
+
+_The game also associates individual citizens with health and wealth values, although these are not viewable without mods. Similarly the game also associates citizens with cohabiting family units, relationships which are very hard to track without dedicated mods._
+
+_Education allows your citizens to work better jobs with higher educational requirements. Industry, commerce and office buildings will only be able to level up if they can employ sufficiently educated workers. The level of residential buildings are also partially dependent upon the smarts of their occupants. Education is provided to the city's youth via schools and universities._
+
+_With age, citizens in the game progress through five life stages:_
+
+_1. Children - will go to elementary schools if there is capacity for them._
+_2. Teens - will go to high schools if there is capacity for them._
+_3. Young Adults - will either attend universities or Campus Areas, or join the jobs market like adults. The 'Education Boost' policy will make them more likely to choose education and the 'Schools Out' policy will make them more likely to choose employment._
+_4. Adults - On becoming adults, citizens will move out of their parent's homes and find new ones. Adults will partner with other adults and have children. Adults will form the bulk of your city's workforce._
+_5. Seniors - On becoming seniors citizens will retire from their jobs. They will continue to shop and use your city's services._
 
 So getting us our little toy universe model here working involves getting virtual people to live in our city in a manner that’s broadly consistent with how reality works.
 
@@ -181,41 +186,55 @@ Using these figures and others from our data gathering, we use the settings we'v
 
 
 3. Transport
+
 Transport in Cities Skylines takes on two forms. Public transport happens along routes and timetables and infrastructure designed and set by us. Private transport happens on the part of the citizens. When a citizen unit requires movement from one place to another and when that distance is too far to be traveled using purely public transport, the citizen spawns a vehicle. We can control this behavior by setting citizen preferences at a high level. 
-Public Transport
-Railway Network
+
 We replicate here the three main lines that enter and leave the CMC area. 
-1. Main Line: Fort - Maradana - Ragama
-2. Coastal Line: Fort - Ratmalana
-3. Kelani Valley Line: Maradana - Padukka
-Bus Routes
-We implemented three key bus routes:
-1. Route 138: Maharagama - Pettah
-2. Route 174: Kottawa - Borella
-3. Route 100/101: Dehiwala - Pettah
+
+* Main Line: Fort - Maradana - Ragama
+* Coastal Line: Fort - Ratmalana
+* Kelani Valley Line: Maradana - Padukka
+
+Implemented six key bus routes:
+
+* Route 100: Dehiwala - Pettah
+* Route 103: Pettah - Park Road via Narahenpita
+* Route 104: Ja-Ela - Bambalapitiya
+* Route 120: Piliyandala - Pettah
+* Route 138: Maharagama - Pettah
+* Route 174: Kottawa - Borella
+
 Tracks, route markets and stations were placed to match real world routes and locations, using Google Maps and Routemaster.lk as data sources. We have approximated real-world schedules, speeds, and passenger capacities. 
-However, there is a key limitation here. Unlike in the real world, trains and buses in our model run exactly as planned. They do not make sudden stops and they do not deviate from schedules. This limits our ability to replicate real-world variation. 
+
+However, there is a key limitation here. Unlike in the real world, these routes work not on schedules, but on demand - the stations generate numbers of vehicles that inhabit the routes. Unlike in the real world, trains and buses in our model run like clockwork; they do not make sudden stops. It's possivle to dial in this behaviour more precisely by setting the exact limits of passenger capacity, vehicle speeds and tinkering with citizen transport preferences via Lifecycle Rebalanced, but that's work for the future.
 
 
-Private Transport [X]
 The RDA's National Master Plan gives us a table of the vehicle composition at various entry points to the Colombo Municipal Council area. 
+![image](https://github.com/user-attachments/assets/4efbd590-60ed-43d7-a2d3-6b2789405958)
 
-To account for this, we have set the vehicle spawn criteria to percentages that mimic the data here for motorcycles, three wheelers, cars and vans. 
+We used these numbers to loosely set the vehicle spawn criteria for private transport to percentages that mimic the data here for motorcycles, three wheelers, cars and vans. 
+
+![image](https://github.com/user-attachments/assets/5671c3af-5097-4eec-a131-1ddd0e7e0e41)
 
 
 Of course, Cities Skylines also makes assumptions about how traffic behaves, which is not necessarily how traffic behaves in Sri Lanka. For example, vehicles in Skylines follow road rules perfectly and do not park along the sides of the road.
+
 To modify these, we use the TM:PE mod. 
-Buses may ignore lane arrows. 
-Vehicles may enter blocked junctions. 
-Vehicles may do U-turns at junctions. 
-Vehicles going straight on may change lanes at junctions. 
-10% of drivers are reckless.
-Vehicles may park on the sides of streets. This is done by enabling more realistic parking.
+
+* Buses may ignore lane arrows. 
+* Vehicles may enter blocked junctions. 
+* Vehicles may do U-turns at junctions. 
+* Vehicles going straight on may change lanes at junctions. 
+* 10% of drivers are reckless.
+* Vehicles may park on the sides of streets. This is done by enabling more realistic parking.
 
 Cities Skylines has limits on how many vehicles can be active at any given moment. We have modified these limits to the highest possible level. A little over 65,000 vehicles can be moving at any time and a further 65,000 can be parked, for a total of 135,000 vehicles. 
-In Sri Lanka, it is commonly held that there is one vehicle for every 14 people. Colombo, as seen from the CoMTrans data, 206 vehicles are present for every 1000 people in Colombo. This is a 1 to 5 ratio. In Skylines, at maximum, the ratio is roughly 1 to 7.7. In our testing, for a population of 284,687, we discovered 28,547 vehicles available. That is a roughly 1:10 ratio. 
+
+In Sri Lanka, it is commonly held that there is one vehicle for every 14 people. Colombo, as seen from the CoMTrans data, 206 vehicles are present for every 1000 people in Colombo. This is a 1 to 5 ratio. In Skylines, at maximum, the ratio is roughly 1 to 7.7. In our testing, at various population counts, we saw a roughly roughly 1:10 ratio. 
+
 This is another key limitation in our toy universe model. Vehicle to population ratios mimic national statistics rather than more granular municipality statistics. Because of the agent based nature of vehicle spawning, these ratios are not easily malleable without tweaking the underlying population dynamics first. Because of the computational limit of the number of vehicles that can be handled here, it is impossible for us to establish a one-to-one match in an area of this size. 
-We have accordingly modified citizen’s transport preferences to take the overall values as close to the maximum thresholds as possible.  Using traffic hotspot information from Google Maps, we then tweak the average speeds of all vehicles until hotspots and loading on roads happen at approximately the same places. 
+
+
 Our final result is X. 
 5. Visuals
 After all this setup, we burned everything to the ground and started over again. 
