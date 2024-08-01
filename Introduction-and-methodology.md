@@ -1,3 +1,7 @@
+# 0. Why, though?
+
+_"All models are wrong, but some are useful." - George E.P. Box_
+
 In early 2024, we embarked on a project that could potentially help the general public better understand the city of Colombo and impacts of various urban design interventions. 
 
 The underlying idea was derived from our experiences at Watchdog. While there is professional expertise out there, that expertise tends to be usually in academic papers and reports, and visualizing things is often quite difficult. If we want everyday citizens to understand some of the problems that we face and to be better able to judge the impact of different decisions, then we need to build something that is a little bit friendlier and more visual.
@@ -194,9 +198,9 @@ Using data from Meta, we were able to examine multiple custom patches ranging fr
 Colombo Municipal Council gives us a figure of 14,742 people per square kilometer - a resting population of 550,030 divided by 37.31 square km. 
 Using these figures and others from our data gathering, we use the settings we've described in the Population section of this wiki. We verified these changes against the population maps that we had built with data from Mera. This allowed us to verify that areas of high population density did in fact have larger numbers of citizens in them and areas of low population density followed likewise. 
 
+None of this is perfectly representative, but we've managed to have a population of over 1 million 20 thousand here. This number will fluctuate, usually in about a +/- 10,000 range, in the normal functioning of the city.
 
-
-3. Transport
+# 5. Transport
 
 Transport in Cities Skylines takes on two forms. Public transport happens along routes and timetables and infrastructure designed and set by us. Private transport happens on the part of the citizens. When a citizen unit requires movement from one place to another and when that distance is too far to be traveled using purely public transport, the citizen spawns a vehicle. We can control this behavior by setting citizen preferences at a high level. 
 
@@ -246,28 +250,32 @@ In Sri Lanka, it is commonly held that there is one vehicle for every 14 people.
 This is another key limitation in our toy universe model. Vehicle to population ratios mimic national statistics rather than more granular municipality statistics. Because of the agent based nature of vehicle spawning, these ratios are not easily malleable without tweaking the underlying population dynamics first. Because of the computational limit of the number of vehicles that can be handled here, it is impossible for us to establish a one-to-one match in an area of this size. 
 
 
-Our final result is X. 
-5. Visuals
+# 6. Visuals
+
 After all this setup, we burned everything to the ground and started over again. 
 While at this point the simulation is technically accurate, it is not visually comparable. Skylines has a default set of 3D assets that it uses for various buildings. These assets do not look very Sri Lankan. 
+
 So, we curated thousands of individual 3D assets and began the work of replacing parts of the city and buildings therein to more closely match the visual feel of Colombo. In some cases, such as with the Nelum Kuluna, we built these 3D models ourselves. 
 
-After testing the assets that we wanted, we used Google Street View to identify building types and curated a combination of assets that would appear for each of the districts that we had demarcated. Some assets we placed by hand, some we allowed to be rebuilt with our newly designated combinations. 3D assets like those used for trains and buses and three wheelers were selected so that they would better match what we see every day on the streets of Colombo. 
-4. Conclusion
-This then is our virtual city of Colombo. It is a nearly faithful replica of all major routes, the skyline of the city of Colombo and its land use. Within this city, virtual citizens are born, they go to school, they get education, they find jobs and they navigate their way back home. In the more computational subfields of policy study, this is called a Digital Twin.
-This virtual Colombo can be used to:
-Visualize and understand current urban design issues
-Test and communicate potential infrastructure changes
-Explore the impact of policy decisions on traffic and population distribution
-Educate students and the public about urban planning concepts
-Throughout our research, we have observed the various problems with the design of Colombo and also various schemes to improve the human condition.  
-The problem with such schemes, even when they are absolutely beneficial to the public, is the difficulty that the public has in understanding them. A good example are the changes proposed by the MCC which was met with massive public backlash and misinformation and also much of the misinformation around the proposed monorails in recent times. 
-This is not entirely the fault of any particular party. Urban design is extremely complex and affects so many other systems. For example, from our experts at the University of Moratuwa that shows what an increase in floating population might do. 
+![image](https://github.com/user-attachments/assets/1ccbcf31-3241-412c-a77e-2d40771b1d54)
 
-As you can see, this is a remarkable series of very complex changes that are hard to visualize. To a large extent, even for researchers like us, this data is packed behind research papers, tables, esoteric calculations, and are thus difficult to visualize and imagine. In fact, in our own prior work on transport, we had to write a 13,000 word piece to explain how transport worked in this country, and that was simply to explain at an overview level, not to explain what might happen. 
-And so, quite often, as in the examples we've cited above, we see this disruption in general social cohesion when one group proposes what seems like an extraordinary smart plan to them and many other groups are simply not capable of understanding it or misunderstand it altogether. What our work gives us is a basic platform on which people can better understand some of the design oddities and the flow of the city of Colombo, but also to imagine and better grasp the nature of different interventions that could happen. 
-For example, what would happen if we increased the number of buses and the routes therein? What would happen if we made private transport exorbitantly expensive or prohibited altogether? What would happen if we were to introduce a monorail or wider pavements or greatly improved the capacity of certain roads? What would happen if he replaced certain parts of the city with both parks and parking space? 
-With this, we have something that can help our readers at least visualize some answers. By providing these logbooks, documentation, methodology and the final files themselves. We also provide a platform on which users can actually depict changes of their own or other changes that they're interested in. 
-We don't claim that this is a completely accurate simulation, by its nature it cannot be. It is more in the realm of a toy universe model that interprets things in a very visual fashion.
-However, the old adage applies. All models are wrong, but some are useful. The experts that we have consulted, who come from backgrounds as university professors and professional urban designers with the UDA, have already voiced suggestions that these things be used to train future students or to be used as tools to easily visualize suggested urban development changes. We present this in the hope that it will be a useful communication tool. 
+After testing the assets that we wanted, we used Google Street View to identify building types and curated a combination of assets that would appear for each of the districts that we had demarcated.
+
+![image](https://github.com/user-attachments/assets/7d1f0436-bace-4fc3-a857-ad765fc49a0a)
+
+ Some assets we placed by hand, some we allowed to be rebuilt with our newly designated combinations. 3D assets like those used for trains and buses and three wheelers were selected so that they would better match what we see every day on the streets of Colombo.
+
+![image](https://github.com/user-attachments/assets/436a3976-f271-47ff-a337-508dfd3e7b65)
+
+It's still not very Sri Lankan: zoom right in and you'll see plenty of assets that look like a generic European blend. Unfortunately, with the time that we have, this is the best we could do. Assets can be swapped out in groups, so if you're interested, it can be made to look much closer to reality. 
+ 
+![image](https://github.com/user-attachments/assets/f2fa626a-a3cb-4ebe-985a-a56630c69bc9)
+
+ 
+# 7. Conclusion
+
+![image](https://github.com/user-attachments/assets/6bec628c-2eb4-4b2d-abcf-3eca5d0aa796)
+
+This then is our virtual city of Colombo. It is a nearly faithful replica of all major routes, the skyline of the city of Colombo and its land use. Within this city, virtual citizens are born, they go to school, they get education, they find jobs and they navigate their way back home. In the more computational subfields of policy study, this is called a Digital Twin.
+
 
