@@ -17,12 +17,13 @@ Choices were also dictated by cost, ease of use and visual ability. CUBE, the de
 
 Of course, this comes with trade-offs. Skylines comes with a hard limit on the virtual populations that it can support. When modified to the limit, the salient ones, for us, are:
 
-298.6 sq km
-1,048,576 citizens
-49,152 individual buildings
-65,636 vehicles at motion
-65,636 parked vehicles
-256 transport lines (bus routes, train routes)
+* 298.6 sq km
+* 1,048,576 citizens
+* 49,152 individual buildings
+* 65,636 vehicles at motion
+* 65,636 parked vehicles
+* 256 transport lines (bus routes, train routes)
+
 So, everything we had to do had to fall within these limits. Thus we begin. 
 
 
@@ -277,5 +278,7 @@ It's still not very Sri Lankan: zoom right in and you'll see plenty of assets th
 ![image](https://github.com/user-attachments/assets/6bec628c-2eb4-4b2d-abcf-3eca5d0aa796)
 
 This then is our virtual city of Colombo. It is a nearly faithful replica of all major routes, the skyline of the city of Colombo and its land use. Within this city, virtual citizens are born, they go to school, they get education, they find jobs and they navigate their way back home. In the more computational subfields of policy study, this is called a Digital Twin.
+
+To get this set up, and for specific settings and configs, please see the rest of this Wiki. We've done as much as we could to make everything replicable. 
 
 
