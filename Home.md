@@ -14,4 +14,5 @@ Our virtual city of Colombo is a save file that contains a map and citizens, bui
 
 1. [Introduction & Methodology](https://github.com/team-watchdog/colombo-skylines/wiki/Introduction-and-methodology)
 2. [Setting up](https://github.com/team-watchdog/colomboskylines/wiki/Setting-up)
+3. [Mods and Asset list](https://github.com/team-watchdog/colombo-skylines/wiki/Mods-and-assets-list)
 3. [Mod Configurations](https://github.com/team-watchdog/colombo-skylines/wiki/mod-configurations)
