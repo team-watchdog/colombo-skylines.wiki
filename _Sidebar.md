@@ -1,0 +1,6 @@
+This is a project by Watchdog Sri Lanka (team-watchdog). Watchdog is a multidisciplinary team of journalists, researchers and software engineers, operating under the Appendix umbrella. We hunt misinformation, investigate matters of public welfare, and build software tools.
+
+We began in April 2019, days after the Easter Sunday bombings in Sri Lanka, as a group of concerned citizens trying to counter misinformation. We did this amidst [government crackdowns on freedom of expression](https://www.buzzfeednews.com/article/janelytvynenko/sri-lanka-social-media-block) and [mass hysteria caused by fake news and rumors](https://slate.com/technology/2019/04/sri-lanka-social-media-block-disinformation.html), building a mobile app that was used by over 200,000 people to verify information and counteract rumors in their own networks.
+
+
+We've been called an [“open-source intelligence research collective”](https://restofworld.org/2022/south-asia-newsletter-sri-lanka-ride-hailing/), and that's fairly accurate. We use a lot of OSINT techniques - a combination of data scraping, analysis of publicly available documents and datasets, paired with old-school boots-on-the-ground journalism.
