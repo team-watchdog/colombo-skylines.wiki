@@ -7,8 +7,15 @@
 ### Game Anarchy
 ![image](https://github.com/user-attachments/assets/fed80b0d-6b1e-416c-a6c6-5492ca88ee4b)
 
+### Improved Public Transport
+![image](https://github.com/user-attachments/assets/3d6889b6-d405-4a88-ad8e-ec34f086ce37)
+
+### Lifecycle Rebalance Revisited
+![image](https://github.com/user-attachments/assets/fc73f500-9630-426d-87b3-83477cf8362b)
+
 ### Loading Screen Mod Revisited
 ![image](https://github.com/user-attachments/assets/379203bf-f039-44d1-962d-208f5d1852b8)
+
 ### TM:PE
 #### General
 ![image](https://github.com/user-attachments/assets/1ca0f534-e363-40e9-8c9a-18fcce69dc3e)
