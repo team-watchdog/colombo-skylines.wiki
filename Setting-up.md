@@ -23,9 +23,11 @@ After the installation is complete, you have to download certain Mods that made 
 This collection of mods help change the functionality of the vanilla game and allow more control over certain functionalities of cities skylines and also allow overriding cities limits. Adding this collection is very much necessary to run the save file without crashing.
 
 ## 2.2 Visual Mods (_Optional_)
-This collection consists of all the mods that make cities' skylines more realistic and beautiful. These mods include shaders, theme editors, etc. 
+[Colombo Skylines: Visual Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3300816822)\
+This collection consists of all the mods that make cities' skylines more realistic and beautiful. These mods include shaders, theme editors, etc.
 
 ## 2.3 Assets (_Required_)
+[Colombo Skylines: Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3300822019)\
 This collection contains all the assets that were used in this save file and the game will crash if these assets are not loaded when the save file is launched.
 
 # 3. Mod & Game Configuration
