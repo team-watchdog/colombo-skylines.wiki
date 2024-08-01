@@ -15,7 +15,9 @@ This mod enhances the public transport in the game, allowing budgets and vehicle
 ![image](https://github.com/user-attachments/assets/3d6889b6-d405-4a88-ad8e-ec34f086ce37)
 
 ### Lifecycle Rebalance Revisited
+Lifecycle Rebalance mod adjusts the game's demographic and lifecycle dynamics to create more realistic population growth and aging patterns. This mod modifies how citizens age, move in, and out of the city, as well as how they progress through life stages like childhood, adulthood, and old age. It aims to smooth out population waves and provide a more consistent and realistic city growth experience, affecting aspects like education, employment, and housing demand.
 
+As an added bonus it also allows vehicle preferences of each sim which we have utilized to match values in the research.
 ![image](https://github.com/user-attachments/assets/fc73f500-9630-426d-87b3-83477cf8362b)
 
 ### Loading Screen Mod Revisited
