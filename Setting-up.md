@@ -46,7 +46,8 @@ Here the files with extension .crp are your game save files.
 Mod config files are a bit of a different story as they are not as straightforward as the save file to locate. Some mod files are located in;\
 **%localappdata > Colossal Order > Cities_Skylines**
 
-To make the porting easier we made a folder that consists of all the mod config files, save files and all you have to do is navigate to **Colossal Order** File and paste the Cities_Skylines File into that. This will replace the mod config files and change it to the targeted configurations.
+To make the porting easier we made a folder that consists of all the mod config files, save files and all you have to do is navigate to **Colossal Order** File and paste the Cities_Skylines File into that. This will replace the mod config files and change it to the targeted configurations.\
+[Local App Data](https://github.com/team-watchdog/colombo-skylines/tree/4961fb466910de8b1e3ea4407b3601238bdbc35a/localappdata)
 
 _Some mods have there config files in the steam app data and to replace these we have to navigate as such;_
 
@@ -55,7 +56,8 @@ _**⚙️ > Manage > Browse Local Files**_
 
 ![image](https://github.com/user-attachments/assets/35a1a820-9c63-47ad-8354-49c2c1eace43)
 
-After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).
+After you’ve located cities skylines file paste the files provided below to replace the necessary config files to run the game as intended. (This is also where the overlay images are situated if you require those files).\
+[Steam App Data](https://github.com/team-watchdog/colombo-skylines/tree/4961fb466910de8b1e3ea4407b3601238bdbc35a/steamappdata)
 
 _**You can pick and choose the necessary config files, but this won’t guarantee you having the same functionality as we intended.**_
 
