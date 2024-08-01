@@ -84,3 +84,4 @@ _**Load Game > Colombo - WIP.crp**_\
 This will take some time to load and you can see the assets loading. Don't worry about the missing assets that are marked in orange; they are small assets that doesn't change the behavior of the game that much.
 ## 3.3 After Launch
 After launching the game to double check if the configurations are in place you can manually go to each game mod and check if they are set to the intended ways.
+[Mod Configurations](https://github.com/team-watchdog/colombo-skylines/wiki/Mod-Configurations)
