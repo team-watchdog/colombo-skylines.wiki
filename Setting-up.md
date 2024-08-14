@@ -16,7 +16,7 @@ We recommend using a high powered windows PC to run the Colombo Skylines save fi
 - **Storage**: 8 GB available space
 
 # 2. Mods & Assets
-After the installation is complete, you have to download certain Mods that made the simulation of Colombo possible and some assets that gave the look and feel of Colombo city to the game. To make the process easier we have made workshop collections to easily add the relevant mods and assets. They are categorized according to the type of Assets or Mods that are inside each collection and by subscribing to them you can get the you can get the intended mods & assets (_Make sure you add only, don't override existing assets and mods_).
+After the installation is complete, you have to download certain Mods that made the simulation of Colombo possible and some assets that gave the look and feel of Colombo city to the game. To make the process easier we have made workshop collections to easily add the relevant mods and assets. They are categorized according to the type of Assets or Mods that are inside each collection and by subscribing to them you can get the intended mods & assets (_Make sure you add only, don't override existing assets and mods_).
 
 ## 2.1 Functionality Mods (_Required_)
 [Colombo Skylines: Functionality Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3300239313)\
