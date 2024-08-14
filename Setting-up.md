@@ -13,7 +13,7 @@ We recommend using a high powered windows PC to run the Colombo Skylines save fi
 - **Graphics**: Nvidia® GeForce™ GTX 580 (1.5 GB) | AMD® Radeon™ RX 560 (4 GB)
 - **DirectX**: Version 11
 - **Network**: Broadband Internet connection
-- **Storage**: 8 GB available space
+- **Storage**: 12 GB available space
 
 # 2. Mods & Assets
 After the installation is complete, you have to download certain Mods that made the simulation of Colombo possible and some assets that gave the look and feel of Colombo city to the game. To make the process easier we have made workshop collections to easily add the relevant mods and assets. They are categorized according to the type of Assets or Mods that are inside each collection and by subscribing to them you can get the intended mods & assets (_Make sure you add only, don't override existing assets and mods_).
@@ -40,6 +40,10 @@ To have the same functionality we intended when designing the city you need to c
 First, download the .crp file here: https://github.com/team-watchdog/colombo-skylines/releases/download/v1.0.0/Colombo.crp
 
 This is the save file that contains our city of Colombo. Next, you must place this into the save file location of your copy of Cities Skylines.
+
+To download other configuration and overlay files you may have to download all the files in the Github repository by going to;
+homepage of the colombo-skylines repository -> Code -> Download Zip
+![image](https://github.com/user-attachments/assets/9a40ee3e-99fb-4bdd-8e06-90d09bdddbdc)
 
 ### 3.1.1 Save File Location
 To find the save file Location in your PC, first run the command **_windows + R_**. This will prompt you a window that looks like this,\
